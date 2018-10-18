@@ -15,3 +15,7 @@ https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20181018014412&Sea
 Compact Flash CF to 3.5 Female 40 Pin IDE Bootable Adapter Converter Card
 https://www.ebay.com/itm/Compact-Flash-CF-to-3-5-Female-40-Pin-IDE-Bootable-Adapter-Converter-Card/400547304336?epid=17004509293
 
+IDE Drive to Parallel Port Bridgeboard w/ Datastor EP-2000 chipset
+https://www.ebay.com/itm/273395273722?91324057351
+
+
