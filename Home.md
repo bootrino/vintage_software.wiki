@@ -47,3 +47,6 @@ https://www.ebay.com/itm/SanDisk-ImageMate-External-Drive-SDDR-04-Parallel-Port-
 
 MS-DOS driver for an SD card connected via a parallel port
 http://www.vcfed.org/forum/showthread.php?41090-MS-DOS-driver-for-an-SD-card-connected-via-a-parallel-port
+
+FatFs - Generic FAT Filesystem Module
+http://elm-chan.org/fsw/ff/00index_e.html
