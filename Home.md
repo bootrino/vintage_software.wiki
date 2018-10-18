@@ -18,4 +18,5 @@ https://www.ebay.com/itm/Compact-Flash-CF-to-3-5-Female-40-Pin-IDE-Bootable-Adap
 IDE Drive to Parallel Port Bridgeboard w/ Datastor EP-2000 chipset
 https://www.ebay.com/itm/273395273722?91324057351
 
-
+Linux paride info
+https://www.kernel.org/doc/Documentation/blockdev/paride.txt
