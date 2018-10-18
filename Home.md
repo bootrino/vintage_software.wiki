@@ -33,6 +33,9 @@ https://www.amazon.com/Lexar-Media-Reader-Memory-RW002-001/dp/B004ZSDGS6/ref=sr_
 
 https://www.amazon.com/SanDisk-ImageMate-External-Parallel-CompactFlash/dp/B00001RMD7/ref=sr_1_3
 
+SanDisk ImageMate CompactFlash External Drive (1998) Parallel Port Version NEW
 https://www.ebay.ca/itm/263984565554 USD $10 offer made
 
+eFilm CompactFlash Type II to Parallel Port Reader-1 Writer With Software Disc
+https://www.ebay.com.au/itm/eFilm-CompactFlash-Type-II-to-Parallel-Port-Reader-1-Writer-With-Software-Disc/323431610820
 
