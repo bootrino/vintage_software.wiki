@@ -11,3 +11,7 @@ https://www.aliexpress.com/item/SD-SDHC-SDXC-MMC-Memory-Card-to-IDE-2-5-Inch-44P
 
 AliExpress search for sd to ide
 https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20181018014412&SearchText=sd+to+ide
+
+Compact Flash CF to 3.5 Female 40 Pin IDE Bootable Adapter Converter Card
+https://www.ebay.com/itm/Compact-Flash-CF-to-3-5-Female-40-Pin-IDE-Bootable-Adapter-Converter-Card/400547304336?epid=17004509293
+
