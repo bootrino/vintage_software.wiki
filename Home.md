@@ -56,3 +56,7 @@ http://www.vcfed.org/forum/showthread.php?41090-MS-DOS-driver-for-an-SD-card-con
 
 FatFs - Generic FAT Filesystem Module
 http://elm-chan.org/fsw/ff/00index_e.html
+
+Some really good into on implementing IDE on CP/M
+http://cpuville.com/Code/CPM-on-a-new-computer.html
+
