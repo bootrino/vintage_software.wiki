@@ -20,3 +20,11 @@ https://www.ebay.com/itm/273395273722?91324057351
 
 Linux paride info
 https://www.kernel.org/doc/Documentation/blockdev/paride.txt
+
+IDE Drive to Parallel Port Bridgeboard w/ Datastor EP-2000 chipset US $45.78
+https://www.ebay.com/itm/273395273722?91324057351
+
+
+
+
+
