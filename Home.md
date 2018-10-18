@@ -25,7 +25,13 @@ IDE Drive to Parallel Port Bridgeboard w/ Datastor EP-2000 chipset
 https://www.ebay.com/itm/273395273722?91324057351 US $45.78
 https://www.pimfg.com/product-detail/PRIDE-3020 $39.54
 
+https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=%22parallel+port%22+reader&rh=i%3Aaps%2Ck%3A%22parallel+port%22+reader
 
+
+https://en.wikipedia.org/wiki/SmartMedia
+https://www.amazon.com/Lexar-Media-Reader-Memory-RW002-001/dp/B004ZSDGS6/ref=sr_1_4
+
+https://www.amazon.com/SanDisk-ImageMate-External-Parallel-CompactFlash/dp/B00001RMD7/ref=sr_1_3
 
 
 
