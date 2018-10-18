@@ -41,3 +41,6 @@ https://www.ebay.com.au/itm/eFilm-CompactFlash-Type-II-to-Parallel-Port-Reader-1
 
 SanDisk ImageMate CompactFlash External Drive (1998) Parallel Port Version NEW (offered USD $21 auto declined)
 https://www.ebay.com.au/itm/SanDisk-USB-Imagemate-CompactFlash-Card-Reader-External-Drive-New-Sealed/223104426026
+
+SanDisk ImageMate CompactFlash External Drive (1998) Parallel Port Version NEW (does not deliver to AU)
+https://www.ebay.com/itm/SanDisk-ImageMate-External-Drive-SDDR-04-Parallel-Port-Memory/263968823757
