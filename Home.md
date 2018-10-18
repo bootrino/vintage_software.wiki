@@ -23,6 +23,8 @@ https://www.kernel.org/doc/Documentation/blockdev/paride.txt
 
 IDE Drive to Parallel Port Bridgeboard w/ Datastor EP-2000 chipset US $45.78
 https://www.ebay.com/itm/273395273722?91324057351
+https://www.pimfg.com/product-detail/PRIDE-3020 $39.54
+
 
 
 
