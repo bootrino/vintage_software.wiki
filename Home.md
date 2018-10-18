@@ -44,3 +44,6 @@ https://www.ebay.com.au/itm/SanDisk-USB-Imagemate-CompactFlash-Card-Reader-Exter
 
 SanDisk ImageMate CompactFlash External Drive (1998) Parallel Port Version NEW (does not deliver to AU)
 https://www.ebay.com/itm/SanDisk-ImageMate-External-Drive-SDDR-04-Parallel-Port-Memory/263968823757
+
+MS-DOS driver for an SD card connected via a parallel port
+http://www.vcfed.org/forum/showthread.php?41090-MS-DOS-driver-for-an-SD-card-connected-via-a-parallel-port
