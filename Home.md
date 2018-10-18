@@ -33,6 +33,6 @@ https://www.amazon.com/Lexar-Media-Reader-Memory-RW002-001/dp/B004ZSDGS6/ref=sr_
 
 https://www.amazon.com/SanDisk-ImageMate-External-Parallel-CompactFlash/dp/B00001RMD7/ref=sr_1_3
 
-
+https://www.ebay.ca/itm/263984565554 USD $10 offer made
 
 
