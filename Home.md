@@ -60,3 +60,5 @@ http://elm-chan.org/fsw/ff/00index_e.html
 Some really good into on implementing IDE on CP/M
 http://cpuville.com/Code/CPM-on-a-new-computer.html
 
+floppies
+https://www.gumtree.com.au/s-ad/creswick/other-electronics-computers/brand-new-sealed-floppy-disks-5-25-dsdd-and-dshd/1195114200
