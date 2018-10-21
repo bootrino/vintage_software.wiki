@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Learning Z80 - super userful
+http://sgate.emt.bme.hu/patai/publications/z80guide/
+
 Sharp 80: TRS-80 Model III Emulator for Windows
 http://sharp80.com/
 
