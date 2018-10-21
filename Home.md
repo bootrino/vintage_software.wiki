@@ -1,5 +1,11 @@
 Welcome to the vintage_software wiki!
 
+Retro Game Dev: C64 Edition
+https://www.amazon.com/Retro-Game-Dev-Derek-Morris/dp/0692980652
+
+eZ80 Acclaim!
+https://www.digikey.com/catalog/en/partgroup/ez80-acclaim/15884
+
 Learning Z80 - super userful
 http://sgate.emt.bme.hu/patai/publications/z80guide/
 
