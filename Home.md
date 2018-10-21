@@ -1,5 +1,16 @@
 Welcome to the vintage_software wiki!
 
+FAT16 file system implementation.
+https://ciernioo.wordpress.com/2015/08/12/fat16-file-system-implementation/
+
+CBM .prg Studio
+http://www.ajordison.co.uk/
+
+High Speed Parallel Port Transfers
+http://www.drdobbs.com/high-speed-parallel-port-transfers/184403260
+
+https://www.x-ways.net/winhex/
+
 RC2014 a nice looking modern homebrew Z80
 includes CP/M IDE
 https://rc2014.co.uk/
