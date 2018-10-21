@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Sharp 80: TRS-80 Model III Emulator for Windows
+http://sharp80.com/
+
 ZX Spectrum IDE with Visual Studio 2017 integration
 https://github.com/Dotneteer/spectnetide
 
