@@ -1,5 +1,9 @@
 Welcome to the vintage_software wiki!
 
+Code for sd card via parallel port
+https://github.com/bootrino/vintage_software/blob/master/SDPP10.zip
+found here: https://www.vogons.org/viewtopic.php?f=46&t=58585
+
 Retro Game Dev: C64 Edition
 https://www.amazon.com/Retro-Game-Dev-Derek-Morris/dp/0692980652
 
