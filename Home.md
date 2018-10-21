@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Made in China — and straight to your Amazon box
+https://www.usatoday.com/story/tech/news/2017/01/26/amazon-china-third-party-sellers-increasing-sales-logistics-fulfillment-by-amazon-fba/95164638/
+
 FAT16 file system implementation.
 https://ciernioo.wordpress.com/2015/08/12/fat16-file-system-implementation/
 
