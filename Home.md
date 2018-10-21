@@ -1,5 +1,14 @@
 Welcome to the vintage_software wiki!
 
+ZX Spectrum IDE with Visual Studio 2017 integration
+https://github.com/Dotneteer/spectnetide
+
+WinAPE : Windows Amstrad Plus Emulator
+http://www.winape.net/
+
+z88dk
+https://www.z88dk.org
+
 Made in China — and straight to your Amazon box
 https://www.usatoday.com/story/tech/news/2017/01/26/amazon-china-third-party-sellers-increasing-sales-logistics-fulfillment-by-amazon-fba/95164638/
 
