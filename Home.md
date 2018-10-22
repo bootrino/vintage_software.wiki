@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+parallel port bit banging
+http://web.archive.org/web/20130226141444/http://www.ccs.neu.edu/home/bchafy/parallel/parallel.html
+
 Code for sd card via parallel port
 https://github.com/bootrino/vintage_software/blob/master/SDPP10.zip
 found here: https://www.vogons.org/viewtopic.php?f=46&t=58585
