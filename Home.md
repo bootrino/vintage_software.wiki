@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Programming the parallel port
+http://electrosofts.com/parallel/
+
 SORCERER TO SORCERER PARALLEL DATA TRANSFER. David Woodberry.
 11 Morris Road, UPWEY, Vic., 3158 (03) 754-6510.
 http://messui.polygonal-moogle.com/comp/sorcerer/exidy_3.pdf
