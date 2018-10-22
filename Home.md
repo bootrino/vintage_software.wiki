@@ -4,6 +4,10 @@ Welcome to the vintage_software wiki!
 https://www.flashair-developers.com/en/documents/api/isdio/
 https://www.flashair-developers.com/en/discover/device/
 
+Connecting from FlashAir to Amazon AWS
+https://flashair-developers.com/en/documents/tutorials/advanced/7/
+
+
 Programming the parallel port
 http://electrosofts.com/parallel/
 
