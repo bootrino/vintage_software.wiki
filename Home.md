@@ -2,6 +2,7 @@ Welcome to the vintage_software wiki!
 
 "iSDIO" is an extended command of SD interface. It enables you advanced and precise control of wireless LAN function of FlashAir mounted on SD host device such as microcomputer board.
 https://www.flashair-developers.com/en/documents/api/isdio/
+https://www.flashair-developers.com/en/discover/device/
 
 Programming the parallel port
 http://electrosofts.com/parallel/
