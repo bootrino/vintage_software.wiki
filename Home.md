@@ -1,5 +1,14 @@
 Welcome to the vintage_software wiki!
 
+parapin -- a Parallel Port Pin Programming Library for Linux
+http://parapin.sourceforge.net/
+
+Connecting sdcard socket to parallel port
+http://blog.vinu.co.in/2012/05/attempt-to-mount-sdmmc-connected-at.html
+
+An attempt to access a memory card (MMC) using a PIC with limited RAM (PIC16F877A)
+http://blog.vinu.co.in/2011/07/attempt-to-access-memory-card-mmc-using.html
+
 Reverse Engineering Toshiba Flashair Wifi SD card
 https://docs.google.com/presentation/d/13OJNOb2IMwp79SDrbxSLF3i7StTgWLdD7QlYpic39r8/
 
