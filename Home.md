@@ -1,5 +1,13 @@
 Welcome to the vintage_software wiki!
 
+https://electronics.stackexchange.com/a/402591/184405
+
+SPI and SD cards
+http://www.dejazzer.com/ee379/lecture_notes/lec12_sd_card.pdf
+
+How SPI works with an SD card
+http://nerdclub-uk.blogspot.com/2012/11/how-spi-works-with-sd-card.html
+
 Playing with FlashAir and FatFs
 http://elm-chan.org/junk/fa/faff.html
 
@@ -8,6 +16,7 @@ https://pypi.org/project/tfatool/
 
 "iSDIO" is an extended command of SD interface. It enables you advanced and precise control of wireless LAN function of FlashAir mounted on SD host device such as microcomputer board.
 https://www.flashair-developers.com/en/documents/api/isdio/
+
 https://www.flashair-developers.com/en/discover/device/
 
 Connecting from FlashAir to Amazon AWS
