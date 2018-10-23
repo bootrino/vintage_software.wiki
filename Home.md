@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Reverse Engineering Toshiba Flashair Wifi SD card
+https://docs.google.com/presentation/d/13OJNOb2IMwp79SDrbxSLF3i7StTgWLdD7QlYpic39r8/
+
 WiFi CoCo for $15 (or for any retro computer with an RS-232 port)
 http://subethasoftware.com/2018/02/01/wifi-coco-for-15-or-for-any-retro-computer-with-an-rs-232-port/
 
