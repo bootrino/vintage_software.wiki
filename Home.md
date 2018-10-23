@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+ESP8266/ESP32/Arduino custom modem<->internet simulator with lots of features
+https://github.com/bozimmerman/Zimodem
+
 How to Use MMC/SDC
 http://elm-chan.org/docs/mmc/mmc_e.html
 
