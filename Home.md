@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+WiFi CoCo for $15 (or for any retro computer with an RS-232 port)
+http://subethasoftware.com/2018/02/01/wifi-coco-for-15-or-for-any-retro-computer-with-an-rs-232-port/
+
 ESP8266/ESP32/Arduino custom modem<->internet simulator with lots of features
 https://github.com/bozimmerman/Zimodem
 
