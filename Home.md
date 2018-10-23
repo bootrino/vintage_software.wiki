@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Playing with FlashAir and FatFs
+http://elm-chan.org/junk/fa/faff.html
+
 Python tfatool: Toshiba FlashAir Tool
 https://pypi.org/project/tfatool/
 
