@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+How to Use MMC/SDC
+http://elm-chan.org/docs/mmc/mmc_e.html
+
 https://electronics.stackexchange.com/a/402591/184405
 
 SPI and SD cards
