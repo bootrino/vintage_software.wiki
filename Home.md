@@ -1,6 +1,10 @@
 Welcome to the vintage_software wiki!
 
+Makerphone kickstarter
+https://www.kickstarter.com/projects/albertgajsak/makerphone-an-educational-diy-mobile-phone/description
+
 WASD keyboards
+
 http://www.wasdkeyboards.com/index.php/gallery
 
 How to code Bluetooth Low Energy (BLE) devices: Emberlight case
