@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+6 things almost every viral Kickstarter has in common
+https://www.pcworld.com/article/2924327/web-social/6-things-almost-every-viral-kickstarter-has-in-common.html
+
 How do I program this BLE location tag?
 https://stackoverflow.com/questions/52968159/how-do-i-program-this-ble-location-tag/52968887#52968887
 
