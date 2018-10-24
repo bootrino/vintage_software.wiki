@@ -1,5 +1,11 @@
 Welcome to the vintage_software wiki!
 
+How to code Bluetooth Low Energy (BLE) devices: Emberlight case
+https://www.polidea.com/blog/Emberlight_turns_light_bulbs_into_smart_ones/
+
+How to identify a key press from a bluetooth low energy tag on the iPhone?
+https://stackoverflow.com/questions/10612442/how-to-identify-a-key-press-from-a-bluetooth-low-energy-tag-on-the-iphone
+
 BlueTooth GATT specification
 https://www.bluetooth.com/specifications#gattspec
 
