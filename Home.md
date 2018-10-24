@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+How do I program this BLE location tag?
+https://stackoverflow.com/questions/52968159/how-do-i-program-this-ble-location-tag/52968887#52968887
+
 Makerphone kickstarter
 https://www.kickstarter.com/projects/albertgajsak/makerphone-an-educational-diy-mobile-phone/description
 
