@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+WASD keyboards
+http://www.wasdkeyboards.com/index.php/gallery
+
 How to code Bluetooth Low Energy (BLE) devices: Emberlight case
 https://www.polidea.com/blog/Emberlight_turns_light_bulbs_into_smart_ones/
 
