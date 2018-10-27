@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Exidy Sorcerer Modem7 implementation 300BPS WAV
+https://www.dropbox.com/s/03racdgx9giumrb/modem7.wav?dl=0
+
 6 things almost every viral Kickstarter has in common
 https://www.pcworld.com/article/2924327/web-social/6-things-almost-every-viral-kickstarter-has-in-common.html
 
