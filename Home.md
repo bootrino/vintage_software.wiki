@@ -1,5 +1,7 @@
 Welcome to the vintage_software wiki!
 
+How to get your Kickstarter hardware made fast and succeed
+https://community.arm.com/iot/embedded/b/embedded-blog/posts/how-to-get-your-kickstarter-hardware-made-fast-and-succeed-the-numbers-don-t-lie
 
 Hardware is Hard: Getting a Kickstarter project out the door
 https://medium.com/triggertrap-playbook/hardware-is-hard-getting-a-kickstarter-project-shipped-59c9596bdd7f
