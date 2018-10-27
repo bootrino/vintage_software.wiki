@@ -1,5 +1,9 @@
 Welcome to the vintage_software wiki!
 
+
+Hardware is Hard: Getting a Kickstarter project out the door
+https://medium.com/triggertrap-playbook/hardware-is-hard-getting-a-kickstarter-project-shipped-59c9596bdd7f
+
 Exidy Sorcerer CP/M logical device redirection & file transfer
 http://www.vcfed.org/forum/showthread.php?66126-Exidy-Sorcerer-CP-M-logical-device-redirection
 
