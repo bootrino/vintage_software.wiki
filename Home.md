@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Exidy Sorcerer CP/M logical device redirection & file transfer
+http://www.vcfed.org/forum/showthread.php?66126-Exidy-Sorcerer-CP-M-logical-device-redirection
+
 Exidy Sorcerer Modem7 implementation 300BPS WAV
 https://www.dropbox.com/s/03racdgx9giumrb/modem7.wav?dl=0
 
