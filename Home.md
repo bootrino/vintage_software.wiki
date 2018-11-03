@@ -1,5 +1,11 @@
 Welcome to the vintage_software wiki!
 
+Conference badge manufacturing
+https://github.com/cnlohr/swadges2017/issues/3
+For us we've been using elecrow: http://elecrow.com/
+For some other projects we've used Ai Green, but I can't seem to find information on them at the moment.
+I've also used pcbway commercially. http://pcbway.com
+
 How to get your Kickstarter hardware made fast and succeed
 https://community.arm.com/iot/embedded/b/embedded-blog/posts/how-to-get-your-kickstarter-hardware-made-fast-and-succeed-the-numbers-don-t-lie
 
