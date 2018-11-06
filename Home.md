@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+https://github.com/bluekitchen/btstack/blob/master/example/hid_host_demo.c
+https://github.com/bluekitchen/btstack/blob/master/example/hid_keyboard_demo.c
+
 Conference badge manufacturing
 https://github.com/cnlohr/swadges2017/issues/3
 For us we've been using elecrow: http://elecrow.com/
