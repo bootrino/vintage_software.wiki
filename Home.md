@@ -1,5 +1,12 @@
 Welcome to the vintage_software wiki!
 
+LPTshield - Parallel port for Arduinos!
+https://www.tindie.com/products/uptoolate/lptshield-parallel-port-for-arduinos/
+
+SPI slave example esp32
+https://github.com/espressif/esp-idf/blob/12b2268ee56dac79988b75dbb49a453629ed8022/examples/peripherals/spi_slave/sender/main/app_main.c
+
+bluetooth bluekitchen examples esp32
 https://github.com/bluekitchen/btstack/blob/master/example/hid_host_demo.c
 https://github.com/bluekitchen/btstack/blob/master/example/hid_keyboard_demo.c
 
