@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Shugart 8 inch floppy drive manual
+http://deramp.com/downloads/floppy_drives/shugart/SA800%20OEM%20Manual.pdf
+
 LPTshield - Parallel port for Arduinos!
 https://www.tindie.com/products/uptoolate/lptshield-parallel-port-for-arduinos/
 
