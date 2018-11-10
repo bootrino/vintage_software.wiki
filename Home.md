@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+Serial file transfer under CP/M-80 and CP/M-86
+https://groups.google.com/forum/#!topic/comp.os.cpm/d1Y67fl5Shc
+
 zmac - Z-80 Macro Cross Assembler
 http://www.48k.ca/zmac.html
 
