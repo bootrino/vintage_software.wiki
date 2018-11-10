@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+zmac - Z-80 Macro Cross Assembler
+http://www.48k.ca/zmac.html
+
 Virtual Sector Generator
 http://deramp.com/vsg.html
 
