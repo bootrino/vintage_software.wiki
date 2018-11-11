@@ -1,5 +1,7 @@
 Welcome to the vintage_software wiki!
 
+https://www.aliexpress.com/item/ESP8266-ESP-12S-DIY-Wifi-attaque-WIFI-advertising-machine/32822640337.html
+
 Serial file transfer under CP/M-80 and CP/M-86
 https://groups.google.com/forum/#!topic/comp.os.cpm/d1Y67fl5Shc
 
