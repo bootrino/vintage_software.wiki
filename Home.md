@@ -1,5 +1,11 @@
 Welcome to the vintage_software wiki!
 
+Z80 xmodem
+http://deramp.com/downloads/misc_software/xmodem/
+
+compact xmodem for CP/M
+https://groups.google.com/forum/#!topic/comp.os.cpm/1EdJzNh1ekM
+
 https://www.aliexpress.com/item/Wireless-module-CH340-Injector-for-Sony-PS4-USB-WiFi-Crack-Module-ESP8266-12-CHIP/32891252582.html
 https://www.aliexpress.com/item/NS-Atmosphere-Switch-Payloads-RCM-Injector-with-Battery-Support-SX-OS-Atmosphere-Hekate-ReiNX/32952360242.html
 https://www.aliexpress.com/item/ESP8266-ESP-12S-DIY-Wifi-attaque-WIFI-advertising-machine/32822640337.html
