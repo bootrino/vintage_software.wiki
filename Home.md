@@ -1,5 +1,8 @@
 Welcome to the vintage_software wiki!
 
+"passing control between user programs and the monitor"
+https://ia600701.us.archive.org/23/items/Sorcer_Technical_Manual_1979-03_Exidy/Sorcer_Technical_Manual_1979-03_Exidy.pdf
+
 Z80 xmodem
 http://deramp.com/downloads/misc_software/xmodem/
 
